@@ -19,8 +19,8 @@ The **Data Science Institute (DSI)**, powered by American Family Insurance, is c
 | Repo | Commits | Description |
 | --- | ---: | --- |
 | [.github](https://github.com/UW-Madison-DSI/.github) | 14 | Landing page of GitHub organization |
+| [rgvflood](https://github.com/UW-Madison-DSI/rgvflood) | 9 | FLUJOS RGV floodmaps app |
 | [pixi-docker-chtc](https://github.com/UW-Madison-DSI/pixi-docker-chtc) | 4 | Example configurations for using containerized pixi environments with HTCondor and GPUs |
-| [hela_hpv18](https://github.com/UW-Madison-DSI/hela_hpv18) | 1 |  |
 
-_Updated 2026-11-16_
+_Updated 2026-11-23_
 <!-- ACTIVE_REPOS:END -->
