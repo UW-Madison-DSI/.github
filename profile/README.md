@@ -18,8 +18,9 @@ The **Data Science Institute (DSI)**, powered by American Family Insurance, is c
 
 | Repo | Commits | Description |
 | --- | ---: | --- |
-| [.github](https://github.com/UW-Madison-DSI/.github) | 15 | Landing page of GitHub organization |
-| [rgvflood](https://github.com/UW-Madison-DSI/rgvflood) | 9 | FLUJOS RGV floodmaps app |
+| [.github](https://github.com/UW-Madison-DSI/.github) | 16 | Landing page of GitHub organization |
+| [rgvflood](https://github.com/UW-Madison-DSI/rgvflood) | 8 | FLUJOS RGV floodmaps app |
+| [agentic-web-extraction](https://github.com/UW-Madison-DSI/agentic-web-extraction) | 5 | Web crawling agent + Structural extraction |
 
-_Updated 2026-12-01_
+_Updated 2026-12-08_
 <!-- ACTIVE_REPOS:END -->
