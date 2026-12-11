@@ -2,13 +2,11 @@
 //
 // 1. Pulls live stats from the GitHub REST API for ORG (default UW-Madison-DSI).
 // 2. Loads profile/template.html in headless Chromium with stats injected.
-// 3. Screenshots a 1280×320 viewport to profile/banner.png.
+// 3. Screenshots the 1280×200 #banner element at 2x to profile/banner.png.
 //
 // Env vars:
 //   GITHUB_TOKEN  required — Actions provides this automatically
 //   ORG           optional, default 'UW-Madison-DSI'
-//
-// Deps: @octokit/rest, playwright (chromium only).
 
 import { Octokit } from "@octokit/rest";
 import { chromium } from "playwright";
@@ -63,7 +61,6 @@ async function getStats() {
 // ---- Render --------------------------------------------------------------
 
 function fmt(n) {
-  // 1234 -> "1,234"; small numbers unchanged
   return new Intl.NumberFormat("en-US").format(n);
 }
 
